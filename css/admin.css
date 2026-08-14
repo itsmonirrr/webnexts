@@ -551,11 +551,34 @@
 @media (max-width: 992px) {
   .admin-sidebar {
     transform: translateX(-100%);
+    box-shadow: 10px 0 30px rgba(0, 0, 0, 0.9);
   }
   .admin-sidebar.open {
     transform: translateX(0);
   }
   .admin-main {
     margin-left: 0;
+  }
+  #admin-sidebar-toggle {
+    display: inline-flex !important;
+  }
+  .admin-topbar {
+    padding: 0 1rem;
+  }
+  .admin-content {
+    padding: 1.25rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 1.75rem 1.25rem;
+  }
+  .modal-card {
+    max-width: 95vw;
+    margin: 0 0.5rem;
+  }
+  .modal-header, .modal-body, .modal-footer {
+    padding: 1rem;
   }
 }

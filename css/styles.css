@@ -1130,6 +1130,39 @@ button {
   gap: 1rem;
 }
 
+/* --- Section Scroll Offset for Sticky Header --- */
+section[id], div[id] {
+  scroll-margin-top: 70px;
+}
+
+/* Touch Target Minimum Sizing */
+.btn, .social-btn, .filter-btn, .nav-link, .btn-icon {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Mobile Nav Drawer Backdrop */
+.nav-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(4px);
+  z-index: 999;
+  opacity: 0;
+  visibility: hidden;
+  transition: var(--transition-normal);
+}
+
+.nav-backdrop.active {
+  opacity: 1;
+  visibility: visible;
+}
+
 /* --- Toast Notifications System --- */
 .toast-container {
   position: fixed;
@@ -1163,11 +1196,11 @@ button {
   to { transform: translateX(0); opacity: 1; }
 }
 
-/* --- Responsive Breakpoints --- */
+/* --- Comprehensive Responsive Breakpoints --- */
 @media (max-width: 1024px) {
   .hero-grid {
     grid-template-columns: 1fr;
-    gap: 3rem;
+    gap: 2.5rem;
   }
   .contact-grid {
     grid-template-columns: 1fr;
@@ -1182,16 +1215,17 @@ button {
     position: fixed;
     top: 0;
     right: -100%;
-    width: 80%;
+    width: 82%;
     max-width: 320px;
     height: 100vh;
     background: var(--bg-card);
     border-left: 1px solid var(--border-color);
     flex-direction: column;
     justify-content: center;
-    gap: 2rem;
+    gap: 1.5rem;
     transition: var(--transition-normal);
     box-shadow: -10px 0 30px rgba(0, 0, 0, 0.8);
+    z-index: 1000;
   }
 
   .nav-menu.active {
@@ -1205,5 +1239,60 @@ button {
   .footer-grid {
     grid-template-columns: 1fr;
     gap: 2rem;
+  }
+
+  .toast-container {
+    bottom: 1rem;
+    right: 1rem;
+    left: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .hero-headline {
+    font-size: 2.1rem;
+  }
+
+  .hero-ctas {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-ctas .btn {
+    width: 100%;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 1.2rem;
+    align-items: flex-start;
+  }
+
+  .floating-badge {
+    position: relative;
+    left: 0;
+    bottom: 0;
+    margin-top: 1.2rem;
+    width: 100%;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-box {
+    padding: 2rem 1.25rem;
+  }
+
+  .contact-form-card {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .modal-card {
+    max-width: 95vw;
   }
 }

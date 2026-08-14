@@ -124,12 +124,31 @@ function initSidebarTabs() {
 function initMobileSidebar() {
   const toggleBtn = document.getElementById("admin-sidebar-toggle");
   const sidebar = document.getElementById("admin-sidebar");
+  if (!toggleBtn || !sidebar) return;
 
-  if (toggleBtn && sidebar) {
-    toggleBtn.onclick = () => {
-      sidebar.classList.toggle("open");
-    };
+  let overlay = document.querySelector(".admin-sidebar-overlay");
+  if (!overlay) {
+    overlay = document.createElement("div");
+    overlay.className = "nav-backdrop admin-sidebar-overlay";
+    document.body.appendChild(overlay);
   }
+
+  function toggleSidebar(show) {
+    if (show) {
+      sidebar.classList.add("open");
+      overlay.classList.add("active");
+    } else {
+      sidebar.classList.remove("open");
+      overlay.classList.remove("active");
+    }
+  }
+
+  toggleBtn.onclick = () => {
+    const isOpen = sidebar.classList.contains("open");
+    toggleSidebar(!isOpen);
+  };
+
+  overlay.onclick = () => toggleSidebar(false);
 }
 
 /* --- Populate Forms from Data Store --- */

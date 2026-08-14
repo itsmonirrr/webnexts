@@ -150,7 +150,7 @@ window.filterPortfolio = function(category) {
   renderPortfolioGrid(category);
 };
 
-/* --- Header Scroll Effect --- */
+/* --- Header Scroll Effect & ScrollSpy --- */
 function initHeaderScroll() {
   const header = document.getElementById("main-header");
   if (!header) return;
@@ -161,10 +161,32 @@ function initHeaderScroll() {
     } else {
       header.classList.remove("scrolled");
     }
+    updateScrollSpy();
   });
 }
 
-/* --- Mobile Navigation Drawer --- */
+function updateScrollSpy() {
+  const sections = document.querySelectorAll("section[id]");
+  const navLinks = document.querySelectorAll(".nav-link");
+  let currentId = "";
+
+  sections.forEach(sec => {
+    const top = sec.offsetTop - 120;
+    const height = sec.offsetHeight;
+    if (window.scrollY >= top && window.scrollY < top + height) {
+      currentId = sec.getAttribute("id");
+    }
+  });
+
+  navLinks.forEach(link => {
+    link.classList.remove("active");
+    if (link.getAttribute("href") === `#${currentId}`) {
+      link.classList.add("active");
+    }
+  });
+}
+
+/* --- Mobile Navigation Drawer & Backdrop --- */
 function initMobileNav() {
   const mobileToggle = document.getElementById("mobile-menu-toggle");
   const navMenu = document.getElementById("nav-menu-drawer");
@@ -172,16 +194,37 @@ function initMobileNav() {
 
   if (!mobileToggle || !navMenu) return;
 
-  mobileToggle.addEventListener("click", () => {
-    mobileToggle.classList.toggle("active");
-    navMenu.classList.toggle("active");
-  });
+  // Create mobile backdrop if not present
+  let backdrop = document.querySelector(".nav-backdrop");
+  if (!backdrop) {
+    backdrop = document.createElement("div");
+    backdrop.className = "nav-backdrop";
+    document.body.appendChild(backdrop);
+  }
 
-  navLinks.forEach(link => {
-    link.addEventListener("click", () => {
+  function toggleMenu(show) {
+    if (show) {
+      mobileToggle.classList.add("active");
+      navMenu.classList.add("active");
+      backdrop.classList.add("active");
+      document.body.style.overflow = "hidden";
+    } else {
       mobileToggle.classList.remove("active");
       navMenu.classList.remove("active");
-    });
+      backdrop.classList.remove("active");
+      document.body.style.overflow = "";
+    }
+  }
+
+  mobileToggle.addEventListener("click", () => {
+    const isOpen = navMenu.classList.contains("active");
+    toggleMenu(!isOpen);
+  });
+
+  backdrop.addEventListener("click", () => toggleMenu(false));
+
+  navLinks.forEach(link => {
+    link.addEventListener("click", () => toggleMenu(false));
   });
 }
 
@@ -192,12 +235,18 @@ function initContactForm() {
 
   form.addEventListener("submit", (e) => {
     e.preventDefault();
-    const name = document.getElementById("contact-name").value;
-    const email = document.getElementById("contact-email").value;
-    const message = document.getElementById("contact-message").value;
+    const name = document.getElementById("contact-name").value.trim();
+    const email = document.getElementById("contact-email").value.trim();
+    const message = document.getElementById("contact-message").value.trim();
 
     if (!name || !email || !message) {
       showToast("Please fill in all required fields.", "error");
+      return;
+    }
+
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(email)) {
+      showToast("Please enter a valid email address.", "error");
       return;
     }
 
@@ -283,6 +332,26 @@ window.closeDemoModal = function() {
   const modalBackdrop = document.getElementById("public-modal-backdrop");
   if (modalBackdrop) modalBackdrop.classList.remove("active");
 };
+
+// Backdrop Click & Escape Key Listener for Modals
+document.addEventListener("click", (e) => {
+  if (e.target.classList.contains("modal-backdrop")) {
+    e.target.classList.remove("active");
+  }
+});
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    document.querySelectorAll(".modal-backdrop").forEach(m => m.classList.remove("active"));
+    const navMenu = document.getElementById("nav-menu-drawer");
+    const mobileToggle = document.getElementById("mobile-menu-toggle");
+    const backdrop = document.querySelector(".nav-backdrop");
+    if (navMenu) navMenu.classList.remove("active");
+    if (mobileToggle) mobileToggle.classList.remove("active");
+    if (backdrop) backdrop.classList.remove("active");
+    document.body.style.overflow = "";
+  }
+});
 
 /* --- Interactive HTML5 Canvas Floating AI & Web Tech Icon Network --- */
 function initBackgroundAnimation() {
