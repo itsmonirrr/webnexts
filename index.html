@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WEBNEXTS — High-Performance Websites & Web Apps Built Fast</title>
+  <meta name="description" content="WEBNEXTS is an IT agency building custom websites and web apps without WordPress complexity. Fast delivery, razor-sharp code, and custom admin panels.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logo/webnext.png">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+  <!-- Animated Background Canvas & Glow Orbs -->
+  <canvas id="bg-canvas"></canvas>
+  
+  <!-- ==========================================================================
+       PUBLIC AGENCY WEBSITE VIEW (#public-view)
+       ========================================================================== -->
+  <div id="public-view" class="public-wrapper">
+
+    <!-- Glowing Orbs with Animations -->
+    <div class="bg-glow-orb bg-glow-1"></div>
+    <div class="bg-glow-orb bg-glow-2"></div>
+    <div class="bg-glow-orb bg-glow-3"></div>
+    <div class="bg-scanline"></div>
+
+    <!-- 1. Header / Sticky Navbar -->
+    <header class="header" id="main-header">
+      <div class="container nav-container">
+        <a href="#home" class="brand-logo">
+          <img src="logo/webnext.png" alt="WEBNEXTS Logo" class="brand-logo-img">
+          <span class="text-gradient">WEBNEXTS</span>
+        </a>
+
+        <nav class="nav-menu" id="nav-menu-drawer">
+          <a href="#home" class="nav-link active">Home</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#portfolio" class="nav-link">Portfolio</a>
+          <a href="#why-us" class="nav-link">Why Us</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="https://wa.me/8801881723028" target="_blank" class="btn btn-primary btn-sm">
+            <span>Get a Quote</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+
+          <div class="mobile-toggle" id="mobile-menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <span class="pulse-dot"></span>
+              <span>⚡ Fast Delivery Core Guarantee • 0% WordPress Hassle</span>
+            </div>
+            <h1 class="hero-headline" id="hero-headline-text">
+              High-Performance Websites & Web Apps. Built Fast. Zero WordPress Mess.
+            </h1>
+            <p class="hero-subheadline" id="hero-subheadline-text">
+              WEBNEXTS delivers bespoke, ultra-fast digital products for ambitious brands. No heavy plugins, no slow themes — just clean, modern code built for maximum conversion.
+            </p>
+
+            <div class="hero-ctas">
+              <a href="https://wa.me/8801881723028" target="_blank" class="btn btn-primary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                <span>Get a Quote on WhatsApp</span>
+              </a>
+              <a href="#portfolio" class="btn btn-secondary">Explore Portfolio</a>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat-item">
+                <span class="stat-num text-gradient">3x Faster</span>
+                <span class="stat-label">Delivery Guarantee</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-num text-gradient">100/100</span>
+                <span class="stat-label">PageSpeed Rating</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-num text-gradient">100%</span>
+                <span class="stat-label">Custom Code</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="visual-card-glass">
+              <div class="code-header">
+                <div class="window-dots">
+                  <span class="dot-red"></span>
+                  <span class="dot-yellow"></span>
+                  <span class="dot-green"></span>
+                </div>
+                <span class="tech-tag">WEBNEXTS CORE v2.6</span>
+              </div>
+
+              <div class="metric-bars">
+                <div class="metric-row">
+                  <div class="metric-info">
+                    <span>Performance Rating</span>
+                    <span class="text-gradient">100% (Optimal)</span>
+                  </div>
+                  <div class="bar-bg"><div class="bar-fill" style="width: 100%;"></div></div>
+                </div>
+                <div class="metric-row">
+                  <div class="metric-info">
+                    <span>Loading Speed</span>
+                    <span class="text-gradient">0.3s (Instant)</span>
+                  </div>
+                  <div class="bar-bg"><div class="bar-fill" style="width: 98%;"></div></div>
+                </div>
+                <div class="metric-row">
+                  <div class="metric-info">
+                    <span>WordPress Plugin Bloat</span>
+                    <span class="text-gradient">0% (Zero Bloat)</span>
+                  </div>
+                  <div class="bar-bg"><div class="bar-fill" style="width: 0%;"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="floating-badge">
+              <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--accent-green);"></div>
+              <div>
+                <strong style="font-size: 0.88rem; display: block;">Live Production Ready</strong>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Deployed & Verified</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Services Section -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-tag">What We Build</span>
+          <h2 class="section-title">End-to-End Digital Solutions</h2>
+          <p class="section-subtitle">Tailored IT services built from the ground up for maximum speed, security, and scalability.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div>
+              <div class="service-icon-box">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <h3 class="service-title">Website Development</h3>
+              <p class="service-desc">Blazing fast corporate & landing page websites built with modern HTML5, CSS3, and JavaScript — no slow WordPress themes or security vulnerabilities.</p>
+            </div>
+            <div class="service-features">
+              <span class="feature-pill">Ultra Fast</span>
+              <span class="feature-pill">SEO Ready</span>
+              <span class="feature-pill">Responsive</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div>
+              <div class="service-icon-box">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+              </div>
+              <h3 class="service-title">Web App Development</h3>
+              <p class="service-desc">Custom web applications, SaaS platforms, and interactive client portals designed for seamless performance and easy scaling.</p>
+            </div>
+            <div class="service-features">
+              <span class="feature-pill">Custom Logic</span>
+              <span class="feature-pill">Scalable</span>
+              <span class="feature-pill">API Ready</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div>
+              <div class="service-icon-box">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+              </div>
+              <h3 class="service-title">E-Commerce Solutions</h3>
+              <p class="service-desc">High-converting online stores with fast checkout flows, product filtering, and custom payment integrations.</p>
+            </div>
+            <div class="service-features">
+              <span class="feature-pill">High Converting</span>
+              <span class="feature-pill">Secure Checkout</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div>
+              <div class="service-icon-box">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              </div>
+              <h3 class="service-title">Admin Panels & Dashboards</h3>
+              <p class="service-desc">Clean, lightweight administration interfaces so you can edit your website content easily without struggling with bloated WordPress controls.</p>
+            </div>
+            <div class="service-features">
+              <span class="feature-pill">Intuitive UI</span>
+              <span class="feature-pill">Zero Bloat</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div>
+              <div class="service-icon-box">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+              </div>
+              <h3 class="service-title">API & Cloud Integrations</h3>
+              <p class="service-desc">Connecting your platform with third-party tools, payment gateways, CRM systems, and headless backends like Firebase or Supabase.</p>
+            </div>
+            <div class="service-features">
+              <span class="feature-pill">REST & GraphQL</span>
+              <span class="feature-pill">Cloud Integration</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div>
+              <div class="service-icon-box">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              </div>
+              <h3 class="service-title">UI/UX & Speed Optimization</h3>
+              <p class="service-desc">Transform outdated, slow websites into modern visual masterpieces optimized for top Google PageSpeed scores.</p>
+            </div>
+            <div class="service-features">
+              <span class="feature-pill">Modern Aesthetic</span>
+              <span class="feature-pill">100 PageSpeed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Portfolio / Demo Showcase Section -->
+    <section class="portfolio" id="portfolio">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-tag">Our Showcase</span>
+          <h2 class="section-title">Featured Projects & Demos</h2>
+          <p class="section-subtitle">Explore a selection of recent web apps and websites built by the WEBNEXTS team.</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="portfolio-filter">
+          <button onclick="filterPortfolio('all')" class="filter-btn active" data-filter="all">All Projects</button>
+          <button onclick="filterPortfolio('website')" class="filter-btn" data-filter="website">Websites</button>
+          <button onclick="filterPortfolio('web-app')" class="filter-btn" data-filter="web-app">Web Apps</button>
+          <button onclick="filterPortfolio('ecommerce')" class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+          <button onclick="filterPortfolio('dashboard')" class="filter-btn" data-filter="dashboard">Admin Panels</button>
+        </div>
+
+        <!-- Portfolio Cards Container -->
+        <div class="portfolio-grid" id="portfolio-grid-container">
+          <!-- Rendered dynamically by app.js from central store -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Why Choose Us Section -->
+    <section class="why-us" id="why-us">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-tag">The WEBNEXTS Advantage</span>
+          <h2 class="section-title">Why Clients Choose Us</h2>
+          <p class="section-subtitle">We remove the frustration from website development by focusing on speed, elegance, and simplicity.</p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-num">01</div>
+            <h3 class="why-title">⚡ Fast Delivery Promise</h3>
+            <p class="why-desc">We deliver complete websites in days, not months. Rapid execution without sacrificing quality is our core commitment.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-num">02</div>
+            <h3 class="why-title">🧹 Custom Admin Panel</h3>
+            <p class="why-desc">Say goodbye to complex, clunky WordPress dashboards. We build tailored, simple management panels that anyone can use effortlessly.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-num">03</div>
+            <h3 class="why-title">🤖 AI-Assisted Precision</h3>
+            <p class="why-desc">We leverage cutting-edge AI coding toolchains to accelerate development, eliminate bugs, and maintain immaculate code quality.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-num">04</div>
+            <h3 class="why-title">📱 100% Responsive & Mobile-First</h3>
+            <p class="why-desc">Every pixel is designed to look fluid and flawless across mobile phones, tablets, laptops, and 4K desktop screens.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. About / Agency Showcase & CTA Section -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-box">
+          <span class="section-tag">About WEBNEXTS</span>
+          <h2 class="section-title" style="margin-bottom: 1.5rem;">We Build Digital Products Built For Growth</h2>
+          <p id="about-description-text" style="color: var(--text-muted); font-size: 1.05rem; line-height: 1.8; max-width: 800px; margin-bottom: 2rem;">
+            WEBNEXTS is an agile IT agency committed to crafting premium custom web applications and ultra-responsive websites. We eliminate the frustration of slow, vulnerable WordPress builds by delivering handcrafted, scalable software using modern frontend frameworks and razor-sharp design.
+          </p>
+
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <span class="feature-pill" style="font-size: 0.85rem; padding: 0.4rem 1rem;">HTML5 / CSS3 / ES6+</span>
+            <span class="feature-pill" style="font-size: 0.85rem; padding: 0.4rem 1rem;">React & Next.js</span>
+            <span class="feature-pill" style="font-size: 0.85rem; padding: 0.4rem 1rem;">Custom Micro-Admin Panels</span>
+            <span class="feature-pill" style="font-size: 0.85rem; padding: 0.4rem 1rem;">REST & Firebase Ready</span>
+          </div>
+        </div>
+
+        <div class="cta-banner">
+          <h2 class="cta-headline">Ready To Launch Your Next Fast Website?</h2>
+          <p style="color: var(--text-muted); margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+            Get in touch with us today for a free consultation and project estimate on WhatsApp.
+          </p>
+          <a href="https://wa.me/8801881723028" target="_blank" class="btn btn-primary">
+            <span>Chat on WhatsApp (01881723028)</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Start Your Project With Us</h2>
+          <p class="section-subtitle">Reach out directly via WhatsApp, email, or send us an inquiry form.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <!-- WhatsApp -->
+            <a href="https://wa.me/8801881723028" target="_blank" class="info-card">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </div>
+              <div>
+                <span class="info-label">WhatsApp Direct</span>
+                <span class="info-value">01881723028</span>
+              </div>
+            </a>
+
+            <!-- Email -->
+            <a href="mailto:webnextsit@gmail.com" class="info-card">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <span class="info-label">Email Support</span>
+                <span class="info-value">webnextsit@gmail.com</span>
+              </div>
+            </a>
+
+            <!-- Location (MUST HAVE id="agency-location") -->
+            <div class="info-card">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="info-label">Head Office Location</span>
+                <span class="info-value" id="agency-location">Dhaka, Bangladesh</span>
+              </div>
+            </div>
+
+            <!-- Social Media Icons -->
+            <div style="margin-top: 1rem;">
+              <span class="info-label" style="display: block; margin-bottom: 0.6rem;">Follow Us</span>
+              <div class="social-links">
+                <a href="https://instagram.com/webnextsit" target="_blank" class="social-btn" title="Instagram @webnextsit">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+                <a href="https://facebook.com/webnextsit" target="_blank" class="social-btn" title="Facebook @webnextsit">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Contact Form -->
+          <div class="contact-form-card">
+            <h3 style="font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; margin-bottom: 1.5rem;">Send Us A Message</h3>
+            <form id="public-contact-form">
+              <div class="form-group">
+                <label class="form-label" for="contact-name">Your Full Name</label>
+                <input type="text" id="contact-name" class="form-input" placeholder="e.g. John Doe" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" class="form-input" placeholder="e.g. john@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-message">Project Brief / Message</label>
+                <textarea id="contact-message" class="form-textarea" placeholder="Tell us about your project requirements..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <span>Submit Inquiry</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="brand-logo">
+              <img src="logo/webnext.png" alt="WEBNEXTS" class="brand-logo-img">
+              <span class="text-gradient">WEBNEXTS</span>
+            </a>
+            <p>High-performance IT agency building websites and web apps for clients, without WordPress complexity, with fast delivery as our core promise.</p>
+          </div>
+
+          <div>
+            <h4 class="footer-title">Quick Links</h4>
+            <div class="footer-links">
+              <a href="#home">Home</a>
+              <a href="#services">Services</a>
+              <a href="#portfolio">Portfolio</a>
+              <a href="#why-us">Why Choose Us</a>
+              <a href="#contact">Contact</a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="footer-title">Services</h4>
+            <div class="footer-links">
+              <a href="#services">Website Development</a>
+              <a href="#services">Web App Development</a>
+              <a href="#services">E-Commerce Solutions</a>
+              <a href="#services">Admin Panels</a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="footer-title">Contact</h4>
+            <div class="footer-links">
+              <a href="https://wa.me/8801881723028" target="_blank">WhatsApp: 01881723028</a>
+              <a href="mailto:webnextsit@gmail.com">webnextsit@gmail.com</a>
+              <a href="#contact">Dhaka, Bangladesh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 WEBNEXTS. All rights reserved.</span>
+          <span>Designed & Built with Speed & Precision.</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Demo Project Modal -->
+    <div class="modal-backdrop" id="public-modal-backdrop">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h3 class="modal-title" id="modal-project-title">Project Details</h3>
+          <button onclick="closeDemoModal()" class="btn-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+        <div class="modal-body">
+          <img id="modal-project-img" src="" alt="" style="width: 100%; height: 240px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: 1.25rem;">
+          <span class="badge-tag badge-green" id="modal-project-category" style="margin-bottom: 0.75rem; display: inline-block;">Category</span>
+          <p id="modal-project-desc" style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;"></p>
+        </div>
+        <div class="modal-footer">
+          <button onclick="closeDemoModal()" class="btn btn-secondary btn-sm">Close</button>
+          <a id="modal-project-link" href="#" target="_blank" class="btn btn-primary btn-sm">Visit Demo Site</a>
+        </div>
+      </div>
+    </div>
+
+  </div> <!-- End #public-view -->
+
+
+  <!-- ==========================================================================
+       ADMIN PANEL SPA VIEW (#admin-view)
+       ========================================================================== -->
+  <div id="admin-view" style="display: none;" class="admin-wrapper">
+
+    <!-- ADMIN LOGIN SCREEN UI -->
+    <div id="admin-login-screen" class="admin-login-screen">
+      <div class="login-card">
+        <div class="login-header">
+          <img src="logo/webnext.png" alt="WEBNEXTS" class="brand-logo-img">
+          <h2 class="login-title text-gradient">Admin Portal</h2>
+          <p class="login-subtitle">Sign in to manage WEBNEXTS agency platform</p>
+        </div>
+
+        <div class="social-login-group">
+          <button type="button" id="btn-social-google" class="btn-social google">
+            <svg viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/></svg>
+            <span>Sign in with Google</span>
+          </button>
+          
+          <button type="button" id="btn-social-facebook" class="btn-social facebook">
+            <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            <span>Sign in with Facebook</span>
+          </button>
+        </div>
+
+        <div class="login-divider">
+          <span>Or sign in with Admin ID</span>
+        </div>
+
+        <form id="admin-login-form">
+          <div class="form-group">
+            <label class="form-label" for="login-admin-id">Admin ID / Email</label>
+            <input type="text" id="login-admin-id" class="form-input" placeholder="admin@webnexts.com" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="login-password">Password</label>
+            <input type="password" id="login-password" class="form-input" placeholder="••••••••" required>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">
+            <span>Sign In to Dashboard</span>
+          </button>
+        </form>
+
+        <div class="demo-login-notice">
+          <span>💡 Quick Demo: Click <a href="javascript:void(0)" id="btn-demo-login" style="text-decoration: underline; font-weight: 700;">Demo Sign In</a> to bypass auth instantly.</span>
+        </div>
+
+        <div style="text-align: center; margin-top: 1.5rem;">
+          <a href="#home" class="btn btn-secondary btn-sm">← Back to Public Website</a>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ADMIN DASHBOARD UI (Post-login state) -->
+    <div id="admin-dashboard-screen" class="admin-dashboard" style="display: none;">
+      
+      <!-- Admin Sidebar Navigation -->
+      <aside class="admin-sidebar" id="admin-sidebar">
+        <div class="sidebar-header">
+          <img src="logo/webnext.png" alt="WEBNEXTS" class="brand-logo-img">
+          <span class="text-gradient" style="font-family: var(--font-display); font-weight: 700; font-size: 1.1rem;">WEBNEXTS ADMIN</span>
+        </div>
+
+        <nav class="sidebar-nav">
+          <button class="nav-item-btn active" data-tab="home">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            <span>Dashboard Home</span>
+          </button>
+
+          <button class="nav-item-btn" data-tab="portfolio">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+            <span>Manage Portfolio/Demos</span>
+          </button>
+
+          <button class="nav-item-btn" data-tab="content">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+            <span>Edit Site Content</span>
+          </button>
+
+          <button class="nav-item-btn" data-tab="logo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <span>Edit Logo</span>
+          </button>
+
+          <button class="nav-item-btn" data-tab="location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Edit Location</span>
+          </button>
+
+          <button class="nav-item-btn" data-tab="account">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            <span>Account Settings</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="user-profile-badge">
+            <div class="avatar-circle">A</div>
+            <div class="user-info">
+              <span class="user-name">Admin Lead</span>
+              <span class="user-role">Super Admin</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Content Area -->
+      <main class="admin-main">
+        <!-- Topbar -->
+        <header class="admin-topbar">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <button id="admin-sidebar-toggle" class="btn-icon" style="display: none;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            </button>
+            <h1 id="topbar-title-text" class="topbar-title">Dashboard Overview</h1>
+          </div>
+
+          <div class="topbar-actions">
+            <a href="#home" class="btn btn-secondary btn-sm">View Live Site</a>
+            <button onclick="adminLogout()" class="btn btn-outline-green btn-sm">Logout</button>
+          </div>
+        </header>
+
+        <!-- Admin Content Body -->
+        <div class="admin-content">
+
+          <!-- TAB 1: Dashboard Home -->
+          <div class="tab-panel active" id="tab-home">
+            <div class="stats-grid">
+              <div class="stat-card">
+                <div>
+                  <span style="font-size: 0.85rem; color: var(--text-muted);">Active Portfolio Items</span>
+                  <h3 style="font-size: 1.8rem; font-family: var(--font-display); font-weight: 700;" class="text-gradient">6 Demos</h3>
+                </div>
+                <div class="stat-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+                </div>
+              </div>
+
+              <div class="stat-card">
+                <div>
+                  <span style="font-size: 0.85rem; color: var(--text-muted);">Active Services</span>
+                  <h3 style="font-size: 1.8rem; font-family: var(--font-display); font-weight: 700;">6 Solutions</h3>
+                </div>
+                <div class="stat-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/></svg>
+                </div>
+              </div>
+
+              <div class="stat-card">
+                <div>
+                  <span style="font-size: 0.85rem; color: var(--text-muted);">System Health</span>
+                  <h3 style="font-size: 1.8rem; font-family: var(--font-display); font-weight: 700; color: var(--accent-green);">100% OK</h3>
+                </div>
+                <div class="stat-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="table-card">
+              <div class="table-header">
+                <h3 style="font-family: var(--font-display); font-size: 1.15rem; font-weight: 700;">Quick Actions & System Overview</h3>
+              </div>
+              <div style="padding: 2rem;">
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Use the left sidebar navigation to manage website content, upload a new logo, update agency location, or manage portfolio demo projects.</p>
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                  <button onclick="openAddProjectModal()" class="btn btn-primary btn-sm">+ Add New Portfolio Project</button>
+                  <button onclick="document.querySelector('.nav-item-btn[data-tab=location]').click()" class="btn btn-secondary btn-sm">Edit Location</button>
+                  <button onclick="document.querySelector('.nav-item-btn[data-tab=content]').click()" class="btn btn-secondary btn-sm">Edit Headlines</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- TAB 2: Manage Portfolio / Demos -->
+          <div class="tab-panel" id="tab-portfolio">
+            <div class="table-card">
+              <div class="table-header">
+                <div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 700;">Manage Portfolio & Demo Projects</h3>
+                  <p style="font-size: 0.85rem; color: var(--text-muted);">Add, edit or remove projects shown on the public showcase grid.</p>
+                </div>
+                <button onclick="openAddProjectModal()" class="btn btn-primary btn-sm">+ Add New Project</button>
+              </div>
+
+              <div class="table-responsive">
+                <table class="admin-table">
+                  <thead>
+                    <tr>
+                      <th>Preview</th>
+                      <th>Project Title</th>
+                      <th>Category</th>
+                      <th>Description</th>
+                      <th>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="admin-portfolio-tbody">
+                    <!-- Rendered dynamically by admin.js -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- TAB 3: Edit Site Content -->
+          <div class="tab-panel" id="tab-content">
+            <div class="table-card" style="padding: 2rem; max-width: 800px;">
+              <h3 style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem;">Edit Public Site Content</h3>
+              <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 2rem;">Changes saved here will update the public website in real time.</p>
+
+              <form id="form-edit-content">
+                <div class="form-group">
+                  <label class="form-label" for="edit-hero-headline">Hero Headline Text</label>
+                  <input type="text" id="edit-hero-headline" class="form-input" required>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="edit-hero-subheadline">Hero Subheadline Text</label>
+                  <textarea id="edit-hero-subheadline" class="form-textarea" required></textarea>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="edit-about-text">About Agency Description</label>
+                  <textarea id="edit-about-text" class="form-textarea" required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Save Content Changes</button>
+              </form>
+            </div>
+          </div>
+
+
+          <!-- TAB 4: Edit Logo -->
+          <div class="tab-panel" id="tab-logo">
+            <div class="table-card" style="padding: 2rem; max-width: 650px;">
+              <h3 style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem;">Edit Agency Logo</h3>
+              <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 2rem;">Upload a new PNG or SVG logo image to update header and footer brand marks across the entire site.</p>
+
+              <div style="margin-bottom: 2rem; text-align: center; background: rgba(255,255,255,0.02); padding: 1.5rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+                <span style="display: block; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">Current Active Logo Preview</span>
+                <img id="current-logo-preview" src="logo/webnext.png" alt="Current Logo" style="height: 60px; margin: 0 auto; object-fit: contain; filter: drop-shadow(0 0 10px rgba(0, 255, 135, 0.4));">
+              </div>
+
+              <div class="image-upload-zone" onclick="document.getElementById('logo-file-input').click()">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-green)" stroke-width="2" style="margin: 0 auto 0.8rem auto;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                <strong style="display: block; font-size: 0.95rem;">Click to upload or drag & drop logo file</strong>
+                <span style="font-size: 0.8rem; color: var(--text-dim);">PNG, SVG, or WebP (Recommended height: 60px+)</span>
+                <input type="file" id="logo-file-input" accept="image/*" style="display: none;">
+              </div>
+            </div>
+          </div>
+
+
+          <!-- TAB 5: Edit Location -->
+          <div class="tab-panel" id="tab-location">
+            <div class="table-card" style="padding: 2rem; max-width: 600px;">
+              <h3 style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem;">Edit Agency Location</h3>
+              <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 2rem;">This text input field updates the <code style="color: var(--accent-green); background: rgba(0,255,135,0.1); padding: 0.2rem 0.5rem; border-radius: 4px;">#agency-location</code> element on the public site contact section in real time.</p>
+
+              <form id="form-edit-location">
+                <div class="form-group">
+                  <label class="form-label" for="edit-location-input">Head Office Location Text</label>
+                  <input type="text" id="edit-location-input" class="form-input" placeholder="e.g. Dhaka, Bangladesh" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Update Location</button>
+              </form>
+            </div>
+          </div>
+
+
+          <!-- TAB 6: Account Settings -->
+          <div class="tab-panel" id="tab-account">
+            <div class="table-card" style="padding: 2rem; max-width: 600px;">
+              <h3 style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem;">Account Security Settings</h3>
+              <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 2rem;">Update Admin ID credentials and password authentication settings.</p>
+
+              <form id="form-account-settings">
+                <div class="form-group">
+                  <label class="form-label" for="account-admin-id">Admin Email / ID</label>
+                  <input type="email" id="account-admin-id" class="form-input" value="admin@webnexts.com" required>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="account-current-pass">Current Password</label>
+                  <input type="password" id="account-current-pass" class="form-input" placeholder="••••••••" required>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="account-new-pass">New Password</label>
+                  <input type="password" id="account-new-pass" class="form-input" placeholder="••••••••" required>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="account-confirm-pass">Confirm New Password</label>
+                  <input type="password" id="account-confirm-pass" class="form-input" placeholder="••••••••" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Save Password Settings</button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </main>
+    </div>
+
+  </div> <!-- End #admin-view -->
+
+
+  <!-- ADMIN PORTFOLIO CRUD MODAL -->
+  <div class="modal-backdrop" id="admin-project-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title" id="project-modal-title">Add New Portfolio Project</h3>
+        <button onclick="closeProjectModal()" class="btn-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <form id="form-project-crud" onsubmit="saveProjectForm(event)">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label" for="proj-title">Project Title</label>
+            <input type="text" id="proj-title" class="form-input" placeholder="e.g. Apex Analytics SaaS" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="proj-category">Category</label>
+            <select id="proj-category" class="form-select">
+              <option value="website">Website</option>
+              <option value="web-app">Web App</option>
+              <option value="ecommerce">E-Commerce</option>
+              <option value="dashboard">Admin Panel</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="proj-desc">Short Description</label>
+            <textarea id="proj-desc" class="form-textarea" placeholder="Brief summary of what was built..." required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="proj-link">Live Demo Link URL</label>
+            <input type="url" id="proj-link" class="form-input" placeholder="https://example.com">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Project Image Upload</label>
+            <input type="file" id="proj-image-file" class="form-input" accept="image/*" onchange="handleProjectImageSelect(this)">
+            <img id="project-preview-img" src="" alt="Preview" style="display: none; width: 100%; height: 160px; object-fit: cover; border-radius: var(--radius-md); margin-top: 0.75rem;">
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" onclick="closeProjectModal()" class="btn btn-secondary btn-sm">Cancel</button>
+          <button type="submit" class="btn btn-primary btn-sm">Save Project</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- JavaScript Modules -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
